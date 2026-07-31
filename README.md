@@ -1,0 +1,8 @@
+# Code to generate synthetic data for extracting the events _Translocaiton_ and _Transportation_ from the VOC archive
+
+## intended usage
+This code is made to create synthetic language data in the style of the VOC archives. It should not be used for general event extraction.
+
+Run _generate.py_ to create synthetic data. It can be run several times to create as much synthetic data as desired.
+
+The code uses external datasets to infuse knowledge on domain-specific entities. These datasets are not included here but should be added and put in a folder named _external_datasets_. 
