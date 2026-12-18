@@ -5,7 +5,7 @@ This code is made to create synthetic language data in the style of the VOC arch
 
 Run _generate.py_ to create synthetic data. It can be run several times to create as much synthetic data as desired.
 
-The code uses external datasets to infuse knowledge on domain-specific entities. These datasets are not included here but should be added and put in a folder named _external_datasets_. 
+The code uses external datasets to infuse knowledge on domain-specific entities. These datasets are not included here but should be added and put in a folder named _external_datasets_. Two of the external datasets we used are available on Dataverse: https://dataverse.nl/dataset.xhtml?persistentId=doi:10.34894/MD59SC and https://dataverse.nl/dataset.xhtml?persistentId=doi:10.34894/5PZPPK
 
 ## publication
 
