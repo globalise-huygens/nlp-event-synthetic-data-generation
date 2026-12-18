@@ -6,3 +6,7 @@ This code is made to create synthetic language data in the style of the VOC arch
 Run _generate.py_ to create synthetic data. It can be run several times to create as much synthetic data as desired.
 
 The code uses external datasets to infuse knowledge on domain-specific entities. These datasets are not included here but should be added and put in a folder named _external_datasets_. 
+
+## publication
+
+This code is used in the paper "ROBE: Reversed-Order-Biased-Experts for Extracting Extreme Long-tail Events from Historical Texts" by Stella Verkijk and Piek Vossen (2026), available here: https://ceur-ws.org/Vol-4340/paper21.pdf
